@@ -33,7 +33,7 @@ In progress
 
 # Overview
 
-In this pattern, we will build a 3-member network (Government, AID org, and Global Citizen) using IBM Blockchain Platform’s Starter Plan. The Government will make a pledge for funding the humanitarian cause which would be tracked on the ledger. Global citizen validates the pledge and track the funds made by government for the humanitarian causes. AID organization periodically receives the funds for the causes. You will learn to create a Blockchain service on starter plan, create the BNA files for the network, configure the blockchain service in your local system and then perform transactions on it using composer playground and composer rest server.
+In this pattern, we build a 3-member network consisting of Government, AID org, and Global Citizen organizations using IBM Blockchain Platform’s Starter Plan. The Government organization pledge for funds the humanitarian cause.  Global citizen validates the pledge and tracks the funds made by the government on the blockchain network. AID organization will periodically receive the funds from the government organization for different causes. After completing this pattern, you will learn to create, configure and interact with the Blockchain service on starter plan using composer playground and composer rest server.
 
 
 # Flow
