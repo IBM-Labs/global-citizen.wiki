@@ -6,7 +6,7 @@ Blockchain for Donation Tracking
 
 # Short Description
 
-Blockchain Network for validating pledges and tracking funds made by government for the humanitarian causes
+Blockchain Network for validating pledges and tracking funds made by the government for the humanitarian causes
 
 # Offering Type
 
@@ -35,6 +35,8 @@ In progress
 
 In this pattern, we build a 3-member network consisting of Government, AID org, and Global Citizen organizations using IBM Blockchain Platform’s Starter Plan. The Government organization pledge for funds the humanitarian cause.  Global citizen validates the pledge and tracks the funds made by the government on the blockchain network. AID organization will periodically receive the funds from the government organization for different causes. After completing this pattern, you will learn to create, configure and interact with the Blockchain service on starter plan using composer playground and composer rest server.
 
+# Flow Diagram
+![Architecture](https://github.com/IBM/global-citizen/blob/master/images/gc.png)
 
 # Flow
 
